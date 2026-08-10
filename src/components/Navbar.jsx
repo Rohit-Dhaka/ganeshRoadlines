@@ -4,7 +4,8 @@ import {
   X,
   ArrowUpRight,  
 } from "lucide-react";
-import Logo from '../assets/logo.png'
+import Logo from '../assets/Logo.png'
+
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
