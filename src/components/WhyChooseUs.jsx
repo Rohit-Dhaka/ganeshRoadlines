@@ -46,9 +46,9 @@ const WhyChooseUs = () => {
 
           <div>
             <div className="mb-4 flex items-center gap-2">
-              <span className="h-2 w-2 rounded-full bg-[#F97316]" />
+              <span className="h-2 w-2 rounded-full bg-primary" />
 
-              <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#F97316]">
+              <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-primary">
                 Why Ganesh Roadlines
               </span>
             </div>
@@ -56,7 +56,7 @@ const WhyChooseUs = () => {
             <h2 className="max-w-[700px] text-[38px] font-semibold leading-[0.98] tracking-[-0.055em] text-[#171717] sm:text-[48px] lg:text-[60px]">
               Built around
               <br />
-              <span className="text-[#F97316]">
+              <span className="text-primary">
                 trust & reliability.
               </span>
             </h2>
@@ -78,22 +78,22 @@ const WhyChooseUs = () => {
 
             <div className="pointer-events-none absolute -right-20 -top-20 h-52 w-52 rounded-full border border-white/[0.06]" />
 
-            <div className="pointer-events-none absolute -bottom-20 -left-20 h-52 w-52 rounded-full bg-[#F97316]/10 blur-[60px]" />
+            <div className="pointer-events-none absolute -bottom-20 -left-20 h-52 w-52 rounded-full bg-primary/10 blur-[60px]" />
 
             <div className="relative z-10">
 
-              <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#F97316] text-white">
+              <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-primary text-white">
                 <ShieldCheck size={19} />
               </div>
 
-              <p className="mt-8 text-[9px] font-semibold uppercase tracking-[0.18em] text-[#F97316]">
+              <p className="mt-8 text-[9px] font-semibold uppercase tracking-[0.18em] text-primary">
                 Our Promise
               </p>
 
               <h3 className="mt-3 max-w-[360px] text-[28px] font-semibold leading-[1.02] tracking-[-0.045em] text-white sm:text-[34px]">
                 Your cargo.
                 <br />
-                <span className="text-[#F97316]">
+                <span className="text-primary">
                   Our responsibility.
                 </span>
               </h3>
@@ -104,7 +104,7 @@ const WhyChooseUs = () => {
               </p>
 
               <div className="mt-7 flex items-center gap-2">
-                <span className="h-1.5 w-1.5 rounded-full bg-[#F97316]" />
+                <span className="h-1.5 w-1.5 rounded-full bg-primary" />
 
                 <span className="text-[9px] uppercase tracking-[0.16em] text-white/35">
                   Ganesh Roadlines
@@ -132,12 +132,12 @@ const WhyChooseUs = () => {
                 >
 
                   {/* NUMBER */}
-                  <span className="text-[9px] font-semibold tracking-[0.15em] text-white/20 group-hover:text-[#F97316]">
+                  <span className="text-[9px] font-semibold tracking-[0.15em] text-white/20 group-hover:text-primary">
                     {reason.number}
                   </span>
 
                   {/* ICON */}
-                  <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-white/[0.06] text-[#F97316] transition-all duration-300 group-hover:bg-[#F97316] group-hover:text-white">
+                  <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-white/[0.06] text-primary transition-all duration-300 group-hover:bg-primary group-hover:text-white">
                     <Icon size={16} />
                   </div>
 
@@ -157,7 +157,7 @@ const WhyChooseUs = () => {
                   {/* ARROW */}
                   <ArrowUpRight
                     size={14}
-                    className="text-white/20 transition-all duration-300 group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-[#F97316]"
+                    className="text-white/20 transition-all duration-300 group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-primary"
                   />
 
                 </div>

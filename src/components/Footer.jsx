@@ -41,7 +41,7 @@ const Footer = () => {
     <footer className="relative overflow-hidden bg-[#111111] text-white">
 
       {/* Decorative Background */}
-      <div className="pointer-events-none absolute -right-40 -top-40 h-[500px] w-[500px] rounded-full bg-[#F97316]/[0.06] blur-[100px]" />
+      <div className="pointer-events-none absolute -right-40 -top-40 h-[500px] w-[500px] rounded-full bg-primary/[0.06] blur-[100px]" />
 
       <div className="pointer-events-none absolute -bottom-40 -left-40 h-[450px] w-[450px] rounded-full bg-orange-500/[0.04] blur-[100px]" />
 
@@ -53,13 +53,13 @@ const Footer = () => {
           <div className="flex flex-col gap-7 lg:flex-row lg:items-center lg:justify-between">
 
             <div>
-              <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#F97316]">
+              <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-primary">
                 Ganesh Roadlines
               </p>
 
               <h2 className="mt-3 max-w-[650px] text-[30px] font-semibold leading-[1.05] tracking-[-0.045em] text-white sm:text-[38px]">
                 Reliable roads.
-                <span className="text-[#F97316]">
+                <span className="text-primary">
                   {" "}Stronger businesses.
                 </span>
               </h2>
@@ -67,7 +67,7 @@ const Footer = () => {
 
             <a
               href="#contact"
-              className="group flex w-fit items-center gap-3 rounded-xl bg-[#F97316] px-5 py-3.5 text-[12px] font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-[#EA580C] hover:shadow-[0_15px_35px_rgba(249,115,22,0.2)]"
+              className="group flex w-fit items-center gap-3 rounded-xl bg-primary px-5 py-3.5 text-[12px] font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-[#EA580C] hover:shadow-[0_15px_35px_rgba(249,115,22,0.2)]"
             >
               Get a Transport Quote
 
@@ -94,7 +94,7 @@ const Footer = () => {
               className="group flex w-fit items-center gap-3"
             >
 
-              <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#F97316] text-white transition-transform duration-300 group-hover:rotate-[-5deg]">
+              <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-primary text-white transition-transform duration-300 group-hover:rotate-[-5deg]">
                 <Truck size={21} strokeWidth={2.2} />
               </div>
 
@@ -104,7 +104,7 @@ const Footer = () => {
                   GANESH
                 </p>
 
-                <p className="mt-1 text-[9px] font-semibold tracking-[0.2em] text-[#F97316]">
+                <p className="mt-1 text-[9px] font-semibold tracking-[0.2em] text-primary">
                   ROADLINES
                 </p>
 
@@ -137,7 +137,7 @@ const Footer = () => {
                   href={link.href}
                   className="group flex w-fit items-center gap-2 text-[12px] text-white/50 transition-colors duration-300 hover:text-white"
                 >
-                  <span className="h-px w-0 bg-[#F97316] transition-all duration-300 group-hover:w-3" />
+                  <span className="h-px w-0 bg-primary transition-all duration-300 group-hover:w-3" />
 
                   {link.name}
                 </a>
@@ -162,7 +162,7 @@ const Footer = () => {
                   href="#services"
                   className="group flex w-fit items-center gap-2 text-[12px] text-white/50 transition-colors duration-300 hover:text-white"
                 >
-                  <span className="h-px w-0 bg-[#F97316] transition-all duration-300 group-hover:w-3" />
+                  <span className="h-px w-0 bg-primary transition-all duration-300 group-hover:w-3" />
 
                   {service}
                 </a>
@@ -184,7 +184,7 @@ const Footer = () => {
               {/* Address */}
               <div className="flex gap-3">
 
-                <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-white/[0.05] text-[#F97316]">
+                <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-white/[0.05] text-primary">
                   <MapPin size={14} />
                 </div>
 
@@ -205,7 +205,7 @@ const Footer = () => {
               {/* Phone */}
               <div className="flex gap-3">
 
-                <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-white/[0.05] text-[#F97316]">
+                <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-white/[0.05] text-primary">
                   <Phone size={14} />
                 </div>
 
@@ -216,7 +216,7 @@ const Footer = () => {
 
                   <a
                     href="tel:+919876543210"
-                    className="mt-1 block text-[12px] text-white/50 transition-colors hover:text-[#F97316]"
+                    className="mt-1 block text-[12px] text-white/50 transition-colors hover:text-primary"
                   >
                     +91 98765 43210
                   </a>
@@ -227,7 +227,7 @@ const Footer = () => {
               {/* Email */}
               <div className="flex gap-3">
 
-                <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-white/[0.05] text-[#F97316]">
+                <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-white/[0.05] text-primary">
                   <Mail size={14} />
                 </div>
 
@@ -238,7 +238,7 @@ const Footer = () => {
 
                   <a
                     href="mailto:info@ganeshroadlines.com"
-                    className="mt-1 block break-all text-[12px] text-white/50 transition-colors hover:text-[#F97316]"
+                    className="mt-1 block break-all text-[12px] text-white/50 transition-colors hover:text-primary"
                   >
                     info@ganeshroadlines.com
                   </a>
@@ -279,7 +279,7 @@ const Footer = () => {
 
             <a
               href="#home"
-              className="flex h-8 w-8 items-center justify-center rounded-full border border-white/10 text-white/40 transition-all duration-300 hover:border-[#F97316] hover:bg-[#F97316] hover:text-white"
+              className="flex h-8 w-8 items-center justify-center rounded-full border border-white/10 text-white/40 transition-all duration-300 hover:border-[#F97316] hover:bg-primary hover:text-white"
               aria-label="Back to top"
             >
               <ArrowUpRight

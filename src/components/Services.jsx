@@ -138,9 +138,9 @@ const Services = () => {
           <div>
 
             <div className="mb-5 flex items-center gap-2">
-              <span className="h-2 w-2 rounded-full bg-[#F97316]" />
+              <span className="h-2 w-2 rounded-full bg-primary" />
 
-              <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#F97316]">
+              <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-primary">
                 What We Move
               </span>
             </div>
@@ -148,7 +148,7 @@ const Services = () => {
             <h2 className="max-w-[800px] text-[42px] font-semibold leading-[0.96] tracking-[-0.06em] text-[#171717] sm:text-[56px] lg:text-[72px]">
               Logistics built
               <br />
-              <span className="text-[#F97316]">
+              <span className="text-primary">
                 around your cargo.
               </span>
             </h2>
@@ -169,7 +169,7 @@ const Services = () => {
             >
               Talk to our logistics team
 
-              <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#171717] text-white transition-all duration-300 group-hover:bg-[#F97316]">
+              <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#171717] text-white transition-all duration-300 group-hover:bg-primary">
                 <ArrowUpRight size={14} />
               </span>
             </a>
@@ -191,7 +191,7 @@ const Services = () => {
 
             <div className="pointer-events-none absolute -right-32 -top-32 h-80 w-80 rounded-full border border-white/[0.06]" />
 
-            <div className="pointer-events-none absolute -bottom-32 -left-20 h-72 w-72 rounded-full bg-[#F97316]/10 blur-[90px]" />
+            <div className="pointer-events-none absolute -bottom-32 -left-20 h-72 w-72 rounded-full bg-primary/10 blur-[90px]" />
 
             <div className="relative z-10">
 
@@ -201,7 +201,7 @@ const Services = () => {
                   Our Logistics Capability
                 </span>
 
-                <span className="text-[10px] font-medium text-[#F97316]">
+                <span className="text-[10px] font-medium text-primary">
                   14 SERVICES
                 </span>
 
@@ -210,14 +210,14 @@ const Services = () => {
 
               <div className="mt-16">
 
-                <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#F97316] text-white">
+                <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-primary text-white">
                   <Route size={21} />
                 </div>
 
                 <h3 className="mt-7 max-w-[500px] text-[34px] font-semibold leading-[1] tracking-[-0.05em] text-white sm:text-[46px]">
                   One network.
                   <br />
-                  <span className="text-[#F97316]">
+                  <span className="text-primary">
                     Multiple solutions.
                   </span>
                 </h3>
@@ -240,7 +240,7 @@ const Services = () => {
               <div className="flex items-center gap-2">
                 <CheckCircle2
                   size={13}
-                  className="text-[#F97316]"
+                  className="text-primary"
                 />
 
                 <span className="text-[10px] text-white/45">
@@ -251,7 +251,7 @@ const Services = () => {
               <div className="flex items-center gap-2">
                 <CheckCircle2
                   size={13}
-                  className="text-[#F97316]"
+                  className="text-primary"
                 />
 
                 <span className="text-[10px] text-white/45">
@@ -262,7 +262,7 @@ const Services = () => {
               <div className="flex items-center gap-2">
                 <CheckCircle2
                   size={13}
-                  className="text-[#F97316]"
+                  className="text-primary"
                 />
 
                 <span className="text-[10px] text-white/45">
@@ -301,7 +301,7 @@ const Services = () => {
 
                 <div className="mt-1.5 flex items-center gap-2">
 
-                  <span className="h-2 w-2 rounded-full bg-[#F97316]" />
+                  <span className="h-2 w-2 rounded-full bg-primary" />
 
                   <span className="text-sm font-medium text-white">
                     Moving business forward
@@ -330,9 +330,9 @@ const Services = () => {
 
             <div className="flex items-center gap-2">
 
-              <span className="h-1.5 w-1.5 rounded-full bg-[#F97316]" />
+              <span className="h-1.5 w-1.5 rounded-full bg-primary" />
 
-              <span className="text-[9px] font-semibold uppercase tracking-[0.2em] text-[#F97316]">
+              <span className="text-[9px] font-semibold uppercase tracking-[0.2em] text-primary">
                 Services
               </span>
 
@@ -340,7 +340,7 @@ const Services = () => {
 
             <h3 className="mt-4 max-w-[260px] text-[32px] font-semibold leading-[1] tracking-[-0.05em] text-[#171717] sm:text-[38px]">
               Everything your
-              <span className="text-[#F97316]">
+              <span className="text-primary">
                 {" "}cargo needs.
               </span>
             </h3>
@@ -354,7 +354,7 @@ const Services = () => {
 
               <div className="flex items-center gap-3">
 
-                <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-white text-[#F97316] shadow-sm">
+                <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-white text-primary shadow-sm">
                   <Building2 size={17} />
                 </div>
 
@@ -394,7 +394,7 @@ const Services = () => {
 
                   <div className="flex items-center">
 
-                    <span className="text-[11px] font-semibold tracking-[0.12em] text-[#B7B7B7] transition-colors duration-300 group-hover:text-[#F97316]">
+                    <span className="text-[11px] font-semibold tracking-[0.12em] text-[#B7B7B7] transition-colors duration-300 group-hover:text-primary">
                       {service.number}
                     </span>
 
@@ -403,7 +403,7 @@ const Services = () => {
 
                   {/* Icon */}
 
-                  <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-white text-[#F97316] shadow-[0_5px_20px_rgba(0,0,0,0.04)] transition-all duration-300 group-hover:bg-[#F97316] group-hover:text-white group-hover:shadow-[0_10px_25px_rgba(249,115,22,0.2)]">
+                  <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-white text-primary shadow-[0_5px_20px_rgba(0,0,0,0.04)] transition-all duration-300 group-hover:bg-primary group-hover:text-white group-hover:shadow-[0_10px_25px_rgba(249,115,22,0.2)]">
                     <Icon size={18} />
                   </div>
 
@@ -412,7 +412,7 @@ const Services = () => {
 
                   <div>
 
-                    <h4 className="text-[17px] font-semibold tracking-[-0.03em] text-[#222] transition-colors duration-300 group-hover:text-[#F97316]">
+                    <h4 className="text-[17px] font-semibold tracking-[-0.03em] text-[#222] transition-colors duration-300 group-hover:text-primary">
                       {service.title}
                     </h4>
 
@@ -425,7 +425,7 @@ const Services = () => {
 
                   {/* Arrow */}
 
-                  <div className="flex h-9 w-9 items-center justify-center rounded-full border border-black/10 text-[#999] transition-all duration-300 group-hover:border-[#F97316] group-hover:bg-[#F97316] group-hover:text-white">
+                  <div className="flex h-9 w-9 items-center justify-center rounded-full border border-black/10 text-[#999] transition-all duration-300 group-hover:border-[#F97316] group-hover:bg-primary group-hover:text-white">
 
                     <ArrowUpRight
                       size={14}

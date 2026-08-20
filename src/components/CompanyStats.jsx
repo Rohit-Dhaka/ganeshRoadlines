@@ -41,7 +41,7 @@ const CompanyStats = () => {
 
           <div className="pointer-events-none absolute -right-16 -top-16 h-[290px] w-[290px] rounded-full border border-white/[0.06]" />
 
-          <div className="pointer-events-none absolute -bottom-32 -left-32 h-[400px] w-[400px] rounded-full bg-[#F97316]/[0.06] blur-[80px]" />
+          <div className="pointer-events-none absolute -bottom-32 -left-32 h-[400px] w-[400px] rounded-full bg-primary/[0.06] blur-[80px]" />
 
           {/* TOP CONTENT */}
           <div className="relative z-10 grid gap-10 p-7 sm:p-10 lg:grid-cols-[0.9fr_1.1fr] lg:p-14">
@@ -51,9 +51,9 @@ const CompanyStats = () => {
 
               {/* Eyebrow */}
               <div className="flex items-center gap-2">
-                <span className="h-2 w-2 rounded-full bg-[#F97316]" />
+                <span className="h-2 w-2 rounded-full bg-primary" />
 
-                <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#F97316]">
+                <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-primary">
                   Our Numbers
                 </span>
               </div>
@@ -63,7 +63,7 @@ const CompanyStats = () => {
                 28 years of
                 <br />
 
-                <span className="text-[#F97316]">
+                <span className="text-primary">
                   moving forward.
                 </span>
               </h2>
@@ -78,7 +78,7 @@ const CompanyStats = () => {
               {/* Mini Network */}
               <div className="mt-8 flex max-w-[400px] items-center gap-3 rounded-2xl border border-white/10 bg-white/[0.03] p-4">
 
-                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#F97316]/10 text-[#F97316]">
+                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary">
                   <Route size={18} />
                 </div>
 
@@ -89,7 +89,7 @@ const CompanyStats = () => {
                       Network
                     </span>
 
-                    <span className="text-[9px] font-medium text-[#F97316]">
+                    <span className="text-[9px] font-medium text-primary">
                       30+ Branches
                     </span>
                   </div>
@@ -102,11 +102,11 @@ const CompanyStats = () => {
 
                     <div className="relative h-px flex-1 bg-white/10">
 
-                      <span className="absolute left-[25%] top-1/2 h-1.5 w-1.5 -translate-y-1/2 rounded-full bg-[#F97316]" />
+                      <span className="absolute left-[25%] top-1/2 h-1.5 w-1.5 -translate-y-1/2 rounded-full bg-primary" />
 
-                      <span className="absolute left-[50%] top-1/2 h-1.5 w-1.5 -translate-y-1/2 rounded-full bg-[#F97316]" />
+                      <span className="absolute left-[50%] top-1/2 h-1.5 w-1.5 -translate-y-1/2 rounded-full bg-primary" />
 
-                      <span className="absolute left-[75%] top-1/2 h-1.5 w-1.5 -translate-y-1/2 rounded-full bg-[#F97316]" />
+                      <span className="absolute left-[75%] top-1/2 h-1.5 w-1.5 -translate-y-1/2 rounded-full bg-primary" />
 
                     </div>
 
@@ -142,7 +142,7 @@ const CompanyStats = () => {
 
                     <ArrowUpRight
                       size={15}
-                      className="text-white/20 transition-all duration-300 group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-[#F97316]"
+                      className="text-white/20 transition-all duration-300 group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-primary"
                     />
 
                   </div>
@@ -178,7 +178,7 @@ const CompanyStats = () => {
                 <div className="flex items-center gap-2">
                   <CheckCircle2
                     size={15}
-                    className="text-[#F97316]"
+                    className="text-primary"
                   />
 
                   <span className="text-[11px] text-white/50">
@@ -189,7 +189,7 @@ const CompanyStats = () => {
                 <div className="flex items-center gap-2">
                   <CheckCircle2
                     size={15}
-                    className="text-[#F97316]"
+                    className="text-primary"
                   />
 
                   <span className="text-[11px] text-white/50">
@@ -200,7 +200,7 @@ const CompanyStats = () => {
                 <div className="flex items-center gap-2">
                   <CheckCircle2
                     size={15}
-                    className="text-[#F97316]"
+                    className="text-primary"
                   />
 
                   <span className="text-[11px] text-white/50">
@@ -212,7 +212,7 @@ const CompanyStats = () => {
 
               <div className="flex items-center gap-3">
 
-                <div className="flex h-8 w-8 items-center justify-center rounded-full bg-[#F97316]/10 text-[#F97316]">
+                <div className="flex h-8 w-8 items-center justify-center rounded-full bg-primary/10 text-primary">
                   <Truck size={14} />
                 </div>
 

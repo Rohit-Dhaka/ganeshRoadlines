@@ -21,7 +21,7 @@ const CTA = () => {
     >
       <div className="mx-auto max-w-[1400px] px-5 sm:px-6 lg:px-8">
 
-        <div className="relative overflow-hidden rounded-[34px] bg-[#F97316]">
+        <div className="relative overflow-hidden rounded-[34px] bg-primary">
 
           {/* Decorative circles */}
           <div className="pointer-events-none absolute -right-32 -top-32 h-[420px] w-[420px] rounded-full border border-white/15" />
@@ -91,7 +91,7 @@ const CTA = () => {
                     key={benefit}
                     className="flex items-center gap-2"
                   >
-                    <span className="flex h-5 w-5 items-center justify-center rounded-full bg-white text-[#F97316]">
+                    <span className="flex h-5 w-5 items-center justify-center rounded-full bg-white text-primary">
                       <Check size={11} />
                     </span>
 
@@ -148,7 +148,7 @@ const CTA = () => {
                     Your Shipment
                   </span>
 
-                  <div className="flex h-9 w-9 items-center justify-center rounded-full bg-white text-[#F97316]">
+                  <div className="flex h-9 w-9 items-center justify-center rounded-full bg-white text-primary">
                     <Route size={15} />
                   </div>
 
@@ -165,7 +165,7 @@ const CTA = () => {
                     {/* Pickup */}
                     <div className="relative flex gap-4">
 
-                      <div className="relative z-10 mt-1 h-[19px] w-[19px] rounded-full border-[5px] border-white/30 bg-[#F97316]" />
+                      <div className="relative z-10 mt-1 h-[19px] w-[19px] rounded-full border-[5px] border-white/30 bg-primary" />
 
                       <div>
                         <p className="text-[9px] uppercase tracking-[0.15em] text-white/40">
@@ -189,7 +189,7 @@ const CTA = () => {
                       <div className="relative z-10 mt-1 flex h-[19px] w-[19px] items-center justify-center rounded-full bg-white">
                         <MapPin
                           size={10}
-                          className="text-[#F97316]"
+                          className="text-primary"
                         />
                       </div>
 
