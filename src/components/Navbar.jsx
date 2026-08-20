@@ -63,7 +63,7 @@ const Navbar = () => {
               >
                 {link.name}
 
-                <span className="absolute -bottom-1 left-0 h-[1.5px] w-0 bg-[#F97316] transition-all duration-300 group-hover:w-full" />
+                <span className="absolute -bottom-1 left-0 h-[1.5px] w-0 bg-primary transition-all duration-300 group-hover:w-full" />
               </a>
             ))}
           </div>
@@ -72,7 +72,7 @@ const Navbar = () => {
           <div className="hidden lg:block">
             <a
               href="#contact"
-              className="group flex items-center gap-2 rounded-xl bg-[#F97316] px-5 py-3 text-[13px] font-semibold text-white transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#EA580C] hover:shadow-[0_10px_25px_rgba(249,115,22,0.25)]"
+              className="group flex items-center gap-2 rounded-xl  bg-primary px-5 py-3 text-[13px] font-semibold text-white transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#EA580C] hover:shadow-[0_10px_25px_rgba(249,115,22,0.25)]"
             >
               Get a Quote
 
@@ -107,7 +107,7 @@ const Navbar = () => {
                     key={link.name}
                     href={link.href}
                     onClick={() => setIsOpen(false)}
-                    className="border-b border-black/5 px-3 py-4 text-sm font-medium text-[#444] transition-colors hover:text-[#F97316]"
+                    className="border-b border-black/5 px-3 py-4 text-sm font-medium text-[#444] transition-colors hover:text-primary"
                   >
                     {link.name}
                   </a>
@@ -116,7 +116,7 @@ const Navbar = () => {
                 <a
                   href="#contact"
                   onClick={() => setIsOpen(false)}
-                  className="mt-4 flex items-center justify-center gap-2 rounded-xl bg-[#F97316] px-5 py-3.5 text-sm font-semibold text-white"
+                  className="mt-4 flex items-center justify-center gap-2 rounded-xl bg-primary px-5 py-3.5 text-sm font-semibold text-white"
                 >
                   Get a Quote
                   <ArrowUpRight size={16} />

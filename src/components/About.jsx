@@ -38,16 +38,16 @@ const About = () => {
 
           <div>
             <div className="mb-4 flex items-center gap-2">
-              <span className="h-2 w-2 rounded-full bg-[#F97316]" />
+              <span className="h-2 w-2 rounded-full bg-primary" />
 
-              <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#F97316]">
+              <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-primary">
                 About Ganesh Roadlines
               </span>
             </div>
 
             <h2 className="max-w-[700px] text-[38px] font-semibold leading-[1.03] tracking-[-0.05em] text-[#171717] sm:text-[50px] lg:text-[64px]">
               Built to move your
-              <span className="text-[#F97316]"> business forward.</span>
+              <span className="text-primary"> business forward.</span>
             </h2>
           </div>
 
@@ -74,7 +74,7 @@ const About = () => {
                 Our Journey
               </span>
 
-              <div className="flex h-10 w-10 items-center justify-center rounded-full border border-white/10 text-[#F97316]">
+              <div className="flex h-10 w-10 items-center justify-center rounded-full border border-white/10 text-primary">
                 <Truck size={17} />
               </div>
             </div>
@@ -86,7 +86,7 @@ const About = () => {
                   28    
                 </span>
 
-                <span className="mt-3 text-4xl font-medium text-[#F97316]">
+                <span className="mt-3 text-4xl font-medium text-primary">
                   +
                 </span>
               </div>
@@ -117,7 +117,7 @@ const About = () => {
                 </div>
 
                 <div className="flex items-center gap-2">
-                  <div className="h-2 w-2 rounded-full bg-[#F97316]" />
+                  <div className="h-2 w-2 rounded-full bg-primary" />
 
                   <div className="h-px w-14 bg-white/20 sm:w-20" />
 
@@ -163,7 +163,7 @@ const About = () => {
                 >
                   Talk to our team
 
-                  <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#F97316] text-white transition-transform duration-300 group-hover:translate-x-1">
+                  <span className="flex h-8 w-8 items-center justify-center rounded-full bg-primary text-white transition-transform duration-300 group-hover:translate-x-1">
                     <ArrowUpRight size={15} />
                   </span>
                 </a>
@@ -206,13 +206,13 @@ const About = () => {
                     className="group rounded-[24px] border border-black/5 bg-white p-5 transition-all duration-300 hover:-translate-y-1 hover:border-orange-200 hover:shadow-[0_15px_40px_rgba(0,0,0,0.06)]"
                   >
                     <div className="flex items-center justify-between">
-                      <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-orange-50 text-[#F97316] transition-colors duration-300 group-hover:bg-[#F97316] group-hover:text-white">
+                      <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-orange-50 text-primary transition-colors duration-300 group-hover:bg-primary group-hover:text-white">
                         <Icon size={18} />
                       </div>
 
                       <Check
                         size={15}
-                        className="text-[#F97316]"
+                        className="text-primary"
                       />
                     </div>
 

@@ -551,9 +551,9 @@ const Location = () => {
           <div className="grid gap-8 lg:grid-cols-[1fr_0.55fr] lg:items-end">
             <div>
               <div className="mb-5 flex items-center gap-2">
-                <span className="h-2 w-2 rounded-full bg-[#F97316]" />
+                <span className="h-2 w-2 rounded-full bg-primary" />
 
-                <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#F97316]">
+                <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-primary">
                   Our Network
                 </span>
               </div>
@@ -561,7 +561,7 @@ const Location = () => {
               <h2 className="max-w-[750px] text-[40px] font-semibold leading-[1] tracking-[-0.055em] text-[#171717] sm:text-[52px] lg:text-[68px]">
                 Moving across
                 <br />
-                <span className="text-[#F97316]">India.</span>
+                <span className="text-primary">India.</span>
               </h2>
             </div>
 
@@ -624,7 +624,7 @@ const Location = () => {
             <Popup>
               <div className="min-w-[150px]">
 
-                <p className="text-[8px] font-semibold uppercase tracking-[0.15em] text-[#F97316]">
+                <p className="text-[8px] font-semibold uppercase tracking-[0.15em] text-primary">
                   Ganesh Roadlines
                 </p>
 
@@ -637,7 +637,7 @@ const Location = () => {
                 </p>
 
                 <div className="mt-2 flex items-center gap-2">
-                  <span className="h-1.5 w-1.5 rounded-full bg-[#F97316]" />
+                  <span className="h-1.5 w-1.5 rounded-full bg-primary" />
 
                   <span className="text-[9px] text-[#666]">
                     {city.type}
@@ -662,7 +662,7 @@ const Location = () => {
 
         <div className="flex items-center gap-3">
 
-          <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#F97316] text-white">
+          <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-primary text-white">
             <Navigation size={15} />
           </div>
 
@@ -712,7 +712,7 @@ const Location = () => {
 
       <div className="flex items-center gap-3 rounded-2xl border border-black/5 bg-white/95 px-4 py-3 shadow-[0_10px_30px_rgba(0,0,0,0.1)] backdrop-blur-md">
 
-        <span className="h-2 w-2 rounded-full bg-[#F97316]" />
+        <span className="h-2 w-2 rounded-full bg-primary" />
 
         <span className="text-[10px] font-medium text-[#333]">
           Ganesh Roadlines Network
@@ -741,7 +741,7 @@ const Location = () => {
 
       <div className="flex items-center gap-3">
 
-        <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#F97316] text-white">
+        <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-primary text-white">
           <MapPin size={15} />
         </div>
 
@@ -798,7 +798,7 @@ const Location = () => {
           <button
             type="button"
             onClick={clearCities}
-            className="text-[9px] text-white/30 transition-colors hover:text-[#F97316]"
+            className="text-[9px] text-white/30 transition-colors hover:text-primary"
           >
             Clear
           </button>
@@ -821,7 +821,7 @@ const Location = () => {
                 key={city.id}
                 type="button"
                 onClick={() => toggleCity(city)}
-                className="group flex items-center gap-2 rounded-full border border-[#F97316]/30 bg-[#F97316]/10 px-3 py-1.5 text-[9px] text-[#F97316] transition-colors hover:bg-[#F97316]/20"
+                className="group flex items-center gap-2 rounded-full border border-[#F97316]/30 bg-primary/10 px-3 py-1.5 text-[9px] text-primary transition-colors hover:bg-primary/20"
               >
 
                 {city.name}
@@ -862,7 +862,7 @@ const Location = () => {
               onClick={() => toggleCity(city)}
               className={`group flex items-center gap-2 rounded-full border px-3 py-2 text-[9px] transition-all duration-200 ${
                 selected
-                  ? "border-[#F97316] bg-[#F97316] text-white"
+                  ? "border-[#F97316] bg-primary text-white"
                   : "border-white/10 bg-white/[0.025] text-white/45 hover:border-white/20 hover:bg-white/[0.05] hover:text-white"
               }`}
             >
@@ -905,7 +905,7 @@ const Location = () => {
 
       <div className="flex items-center gap-2">
 
-        <span className="h-1.5 w-1.5 rounded-full bg-[#F97316]" />
+        <span className="h-1.5 w-1.5 rounded-full bg-primary" />
 
         <span className="text-[10px] text-white/35">
           {selectedCities.length} locations selected
@@ -918,7 +918,7 @@ const Location = () => {
 
       <a
         href="#contact"
-        className="group flex w-fit items-center gap-2 rounded-xl bg-white px-4 py-2.5 text-[10px] font-semibold text-[#171717] transition-all duration-300 hover:bg-[#F97316] hover:text-white"
+        className="group flex w-fit items-center gap-2 rounded-xl bg-white px-4 py-2.5 text-[10px] font-semibold text-[#171717] transition-all duration-300 hover:bg-primary hover:text-white"
       >
 
         Request Transportation

@@ -19,7 +19,7 @@ const Hero = () => {
 
       <div className="pointer-events-none absolute right-[-100px] top-[100px] h-[350px] w-[350px] rounded-full bg-orange-300/20 blur-[120px]" />
 
-      <div className="mx-auto max-w-[1400px] px-5 pb-16 sm:px-6 lg:px-8 lg:pb-20">
+      <div className="container pb-16  lg:pb-20">
 
         {/* Top Content */}
         <div className="grid items-center gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:gap-14">
@@ -29,7 +29,7 @@ const Hero = () => {
 
             {/* Eyebrow */}
             <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-orange-200 bg-white px-3 py-2 shadow-sm">
-              <span className="flex h-6 w-6 items-center justify-center rounded-full bg-orange-100 text-[#F97316]">
+              <span className="flex h-6 w-6 items-center justify-center rounded-full bg-orange-100 text-primary">
                 <Truck size={13} />
               </span>
 
@@ -39,12 +39,12 @@ const Hero = () => {
             </div>
 
             {/* Heading */}
-            <h1 className="max-w-[720px] text-[48px] font-semibold leading-[0.98] tracking-[-0.055em] text-[#171717] sm:text-[62px] lg:text-[76px] xl:text-[84px]">
+            <h1 className="max-w-[720px] font-Outfit text-[48px] font-semibold leading-[0.98] tracking-[-0.055em] text-[#171717] sm:text-[62px] lg:text-[76px] xl:text-[84px]">
 
               Moving Your
               <br />
 
-              <span className="relative inline-block text-[#F97316]">
+              <span className="relative inline-block text-primary">
                 Business Forward
                 <svg
                   className="absolute -bottom-3 left-0 w-full"
@@ -69,7 +69,7 @@ const Hero = () => {
             </h1>
 
             {/* Description */}
-            <p className="mt-8 max-w-[560px] text-[15px] leading-7 text-[#666] sm:text-[16px]">
+            <p className="mt-8 font-Poppins max-w-[560px] text-[15px] leading-7 text-[#666] sm:text-[16px]">
               Ganesh Roadlines delivers dependable and efficient transportation
               solutions with a focus on safety, timely delivery, and
               exceptional service across India.
@@ -80,7 +80,7 @@ const Hero = () => {
 
               <a
                 href="#contact"
-                className="group flex items-center gap-3 rounded-xl bg-[#F97316] px-6 py-3.5 text-[13px] font-semibold text-white shadow-[0_12px_30px_rgba(249,115,22,0.2)] transition-all duration-300 hover:-translate-y-1 hover:bg-[#EA580C]"
+                className="group flex items-center font-Poppins gap-3 rounded-xl bg-primary px-6 py-3.5 text-[13px] font-semibold text-white shadow-[0_12px_30px_rgba(249,115,22,0.2)] transition-all duration-300 hover:-translate-y-1 hover:bg-[#EA580C]"
               >
                 Get a Transport Quote
 
@@ -94,7 +94,7 @@ const Hero = () => {
 
               <a
                 href="#services"
-                className="group flex items-center gap-2 rounded-xl border border-black/10 bg-white px-6 py-3.5 text-[13px] font-semibold text-[#222] transition-all duration-300 hover:border-orange-200 hover:bg-orange-50"
+                className="group flex font-Poppins items-center gap-2 rounded-xl border border-black/10 bg-white px-6 py-3.5 text-[13px] font-semibold text-[#222] transition-all duration-300 hover:border-orange-200 hover:bg-orange-50"
               >
                 Explore Services
 
@@ -110,7 +110,7 @@ const Hero = () => {
             <div className="mt-9 flex flex-wrap items-center gap-x-6 gap-y-3">
 
               <div className="flex items-center gap-2">
-                <div className="flex h-7 w-7 items-center justify-center rounded-full bg-orange-100 text-[#F97316]">
+                <div className="flex h-7 w-7 items-center justify-center rounded-full bg-orange-100 text-primary">
                   <ShieldCheck size={15} />
                 </div>
 
@@ -122,7 +122,7 @@ const Hero = () => {
               <div className="h-4 w-px bg-black/10" />
 
               <div className="flex items-center gap-2">
-                <div className="flex h-7 w-7 items-center justify-center rounded-full bg-orange-100 text-[#F97316]">
+                <div className="flex h-7 w-7 items-center justify-center rounded-full bg-orange-100 text-primary">
                   <Truck size={14} />
                 </div>
 
@@ -176,7 +176,7 @@ const Hero = () => {
             </div>
 
             {/* ORANGE ROTATED CARD */}
-            <div className="absolute -left-2 top-16 z-20 hidden h-[145px] w-[145px] rotate-[-7deg] rounded-[26px] bg-[#F97316] p-5 shadow-[0_20px_40px_rgba(249,115,22,0.25)] sm:block">
+            <div className="absolute -left-2 top-16 z-20 hidden h-[145px] w-[145px] rotate-[-7deg] rounded-[26px] bg-primary p-5 shadow-[0_20px_40px_rgba(249,115,22,0.25)] sm:block">
 
               <div className="flex h-full flex-col justify-between">
 
@@ -231,7 +231,7 @@ const Hero = () => {
                 </div>
 
                 <div className="mt-5 flex items-start gap-3">
-                  <div className="relative z-10 mt-1 h-3.5 w-3.5 rounded-full bg-[#F97316]" />
+                  <div className="relative z-10 mt-1 h-3.5 w-3.5 rounded-full bg-primary" />
 
                   <div>
                     <p className="text-[9px] uppercase tracking-wider text-[#999]">
@@ -254,7 +254,7 @@ const Hero = () => {
               <div className="text-center">
                 <ArrowDownRight
                   size={15}
-                  className="mx-auto text-[#F97316]"
+                  className="mx-auto text-primary"
                 />
 
                 <p className="mt-1 text-[9px] font-semibold uppercase tracking-wider text-white">

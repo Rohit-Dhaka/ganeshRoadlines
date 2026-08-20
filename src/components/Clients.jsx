@@ -28,9 +28,9 @@ const Clients = () => {
           BACKGROUND
       ========================================================= */}
 
-      <div className="pointer-events-none absolute -right-40 top-10 h-[420px] w-[420px] rounded-full bg-[#F97316]/[0.07] blur-[120px]" />
+      <div className="pointer-events-none absolute -right-40 top-10 h-[420px] w-[420px] rounded-full bg-primary/[0.07] blur-[120px]" />
 
-      <div className="pointer-events-none absolute -left-40 bottom-0 h-[380px] w-[380px] rounded-full bg-[#F97316]/[0.04] blur-[100px]" />
+      <div className="pointer-events-none absolute -left-40 bottom-0 h-[380px] w-[380px] rounded-full bg-primary/[0.04] blur-[100px]" />
 
       <div className="pointer-events-none absolute left-1/2 top-1/2 h-[500px] w-[500px] -translate-x-1/2 -translate-y-1/2 rounded-full border border-white/[0.025]" />
 
@@ -51,9 +51,9 @@ const Clients = () => {
           <div>
             <div className="mb-5 flex items-center gap-2">
 
-              <span className="h-2 w-2 rounded-full bg-[#F97316]" />
+              <span className="h-2 w-2 rounded-full bg-primary" />
 
-              <span className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#F97316]">
+              <span className="text-[10px] font-semibold uppercase tracking-[0.22em] text-primary">
                 Our Network
               </span>
 
@@ -63,7 +63,7 @@ const Clients = () => {
               Trusted by businesses
               <br />
 
-              <span className="text-[#F97316]">
+              <span className="text-primary">
                 that keep moving.
               </span>
             </h2>
@@ -97,7 +97,7 @@ const Clients = () => {
 
               <CheckCircle2
                 size={14}
-                className="text-[#F97316]"
+                className="text-primary"
               />
 
               <span className="text-[10px] text-white/45">
@@ -215,13 +215,13 @@ const Clients = () => {
 
             <div className="pointer-events-none absolute -right-20 -top-20 h-48 w-48 rounded-full border border-white/[0.04]" />
 
-            <div className="pointer-events-none absolute -bottom-20 -left-20 h-40 w-40 rounded-full bg-[#F97316]/[0.05] blur-3xl" />
+            <div className="pointer-events-none absolute -bottom-20 -left-20 h-40 w-40 rounded-full bg-primary/[0.05] blur-3xl" />
 
             <div className="relative z-10">
 
               <div className="flex items-center justify-between">
 
-                <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#F97316]/10 text-[#F97316]">
+                <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary/10 text-primary">
                   <Quote size={19} />
                 </div>
 
@@ -240,7 +240,7 @@ const Clients = () => {
 
               <div className="mt-7 flex items-center gap-3">
 
-                <div className="flex h-9 w-9 items-center justify-center rounded-full bg-[#F97316] text-[9px] font-bold text-white">
+                <div className="flex h-9 w-9 items-center justify-center rounded-full bg-primary text-[9px] font-bold text-white">
                   GR
                 </div>
 
@@ -266,7 +266,7 @@ const Clients = () => {
               CTA CARD
           ===================================================== */}
 
-          <div className="group relative overflow-hidden rounded-[28px] bg-[#F97316] p-7 sm:p-9">
+          <div className="group relative overflow-hidden rounded-[28px] bg-primary p-7 sm:p-9">
 
             {/* Decorative circles */}
 
@@ -282,7 +282,7 @@ const Clients = () => {
                   Partner With Us
                 </span>
 
-                <div className="flex h-9 w-9 items-center justify-center rounded-full bg-white text-[#F97316] transition-transform duration-300 group-hover:rotate-12">
+                <div className="flex h-9 w-9 items-center justify-center rounded-full bg-white text-primary transition-transform duration-300 group-hover:rotate-12">
                   <ArrowUpRight size={15} />
                 </div>
 

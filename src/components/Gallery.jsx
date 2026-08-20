@@ -51,7 +51,7 @@ const gallery = [
       className="relative overflow-hidden bg-[#F8F7F4] py-20 sm:py-24 lg:py-32"
     >
       {/* Background decoration */}
-      <div className="pointer-events-none absolute -right-40 top-20 h-[400px] w-[400px] rounded-full bg-[#F97316]/[0.06] blur-[120px]" />
+      <div className="pointer-events-none absolute -right-40 top-20 h-[400px] w-[400px] rounded-full bg-primary/[0.06] blur-[120px]" />
 
       <div className="pointer-events-none absolute -left-40 bottom-20 h-[350px] w-[350px] rounded-full bg-orange-500/[0.04] blur-[100px]" />
 
@@ -65,9 +65,9 @@ const gallery = [
 
           <div>
             <div className="mb-5 flex items-center gap-2">
-              <span className="h-2 w-2 rounded-full bg-[#F97316]" />
+              <span className="h-2 w-2 rounded-full bg-primary" />
 
-              <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#F97316]">
+              <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-primary">
                 Our Gallery
               </span>
             </div>
@@ -75,7 +75,7 @@ const gallery = [
             <h2 className="max-w-[760px] text-[40px] font-semibold leading-[0.98] tracking-[-0.055em] text-[#171717] sm:text-[52px] lg:text-[68px]">
               Built for the
               <br />
-              <span className="text-[#F97316]">
+              <span className="text-primary">
                 road ahead.
               </span>
             </h2>
@@ -91,7 +91,7 @@ const gallery = [
             <div className="mt-5 flex items-center gap-2">
               <Camera
                 size={15}
-                className="text-[#F97316]"
+                className="text-primary"
               />
 
               <span className="text-[10px] font-semibold uppercase tracking-[0.15em] text-[#555]">
@@ -106,7 +106,7 @@ const gallery = [
             GALLERY
         ===================================================== */}
 
-   <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:mt-16 lg:grid-cols-4 lg:grid-rows-2 lg:auto-rows-[220px] h-[60vh]">
+   <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:mt-16 lg:grid-cols-4 lg:grid-rows-2 lg:auto-rows-[220px] sm:h-[60vh]">
 
   {gallery.map((item, index) => (
     <div
@@ -142,7 +142,7 @@ const gallery = [
         <button
           type="button"
           aria-label={`View ${item.title}`}
-          className="flex h-9 w-9 items-center justify-center rounded-full border border-white/15 bg-white/10 text-white opacity-0 backdrop-blur-md transition-all duration-300 group-hover:opacity-100 hover:bg-[#F97316] hover:border-[#F97316]"
+          className="flex h-9 w-9 items-center justify-center rounded-full border border-white/15 bg-white/10 text-white opacity-0 backdrop-blur-md transition-all duration-300 group-hover:opacity-100 hover:bg-primary hover:border-[#F97316]"
         >
           <Maximize2 size={14} />
         </button>
@@ -166,7 +166,7 @@ const gallery = [
         <div className="flex items-end justify-between gap-4">
 
           <div>
-            <p className="mb-1 text-[9px] font-semibold uppercase tracking-[0.18em] text-[#F97316]">
+            <p className="mb-1 text-[9px] font-semibold uppercase tracking-[0.18em] text-primary">
               Ganesh Roadlines
             </p>
 
@@ -182,7 +182,7 @@ const gallery = [
           </div>
 
           {/* ARROW */}
-          <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-white text-[#171717] transition-all duration-300 group-hover:rotate-45 group-hover:bg-[#F97316] group-hover:text-white">
+          <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-white text-[#171717] transition-all duration-300 group-hover:rotate-45 group-hover:bg-primary group-hover:text-white">
             <ArrowUpRight size={15} />
             
           </div>
@@ -215,12 +215,12 @@ const gallery = [
 
               <div className="flex items-center gap-4">
 
-                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-[#F97316] text-white">
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-primary text-white">
                   <TruckIcon />
                 </div>
 
                 <div>
-                  <p className="text-[9px] font-semibold uppercase tracking-[0.18em] text-[#F97316]">
+                  <p className="text-[9px] font-semibold uppercase tracking-[0.18em] text-primary">
                     Always Moving
                   </p>
 
@@ -244,7 +244,7 @@ const gallery = [
 
           <a
             href="#contact"
-            className="group flex items-center justify-between rounded-[26px] bg-[#F97316] p-7 text-white transition-all duration-300 hover:bg-[#171717] sm:p-9"
+            className="group flex items-center justify-between rounded-[26px] bg-primary p-7 text-white transition-all duration-300 hover:bg-[#171717] sm:p-9"
           >
 
             <div>
@@ -261,7 +261,7 @@ const gallery = [
               </p>
             </div>
 
-            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-white text-[#F97316] transition-transform duration-300 group-hover:rotate-45">
+            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-white text-primary transition-transform duration-300 group-hover:rotate-45">
               <MoveUpRight size={17} />
             </div>
 
